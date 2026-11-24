@@ -1,8 +1,12 @@
 # diagrama de clases
 
+<img width="2612" height="500" alt="Figura20_diagrama_clases" src="https://github.com/user-attachments/assets/3f7dc6dd-debb-4e6a-8f17-6a154d5e906f" />
 
-<img width="662" height="364" alt="diagrama proyecto drawio" src="https://github.com/user-attachments/assets/b31ab082-37c3-4d95-beff-eb1c0fde448c" />
 
 # Diagrama de la Arquitectura
 
-<img width="1150" height="1118" alt="DiagramaCapas_farmaciav2" src="https://github.com/user-attachments/assets/1e5aeb27-9122-4be5-a0fa-6dcadd6cb4e3" />
+<img width="746" height="500" alt="Figura21_arquitectura" src="https://github.com/user-attachments/assets/e04966de-5980-48ef-b597-63c2360360bf" />
+
+# Patron Strategy
+
+<img width="1757" height="500" alt="Figura23_patron_strategy" src="https://github.com/user-attachments/assets/333826fc-8388-47ae-9b80-9e49d49a532d" />
